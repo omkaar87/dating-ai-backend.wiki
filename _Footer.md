@@ -1,1 +1,1 @@
-### For frontend documentation please check this repo wiki
+### For frontend documentation please check this repo [wiki](https://github.com/omkaar87/dating-ai-frontend/wiki).
