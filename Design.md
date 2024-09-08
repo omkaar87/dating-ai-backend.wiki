@@ -6,3 +6,8 @@
 
 ![image](https://github.com/user-attachments/assets/8bb5f9f4-6665-41b6-9953-f693551fcefc)
 
+## API Docs
+
+![image](https://github.com/user-attachments/assets/0495ec8f-fbb6-4fe9-a3da-fa7bafa040ad)
+
+
